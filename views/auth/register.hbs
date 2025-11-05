@@ -1,0 +1,18 @@
+<h3>Register</h3>
+<form action="/auth/register" method="post" onsubmit="return checkPass();"> 
+  <div>
+    <label>Username</label>
+    <input type="text" name="username" required>
+  </div>
+  <div>
+    <label>Password</label>
+    <input type="password" name="password" required id="password"> 
+  </div>
+  <div>
+    <label>Retype Password</label>
+    <input type="password" name="retype" required id="retype"> 
+  </div>
+  <span id="retype_error" style="color: red;"></span> 
+  <br><br>
+  <input type="submit" value="Register">
+</form>

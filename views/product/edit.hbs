@@ -1,0 +1,38 @@
+<h1>Edit Product</h1>
+<form action="/product/edit/{{product._id}}" method="post" enctype="multipart/form-data">
+  <div>
+    <label>Name:</label>
+    <input type="text" name="name" required value="{{product.name}}">
+  </div>
+  <div>
+    <label>Price:</label>
+    <input type="number" name="price" required value="{{product.price}}">
+  </div>
+    <div>
+    <label>Image:</label>
+    <p>Current image:</p>
+    <img src="{{product.imageUrl}}" alt="{{product.name}}" width="100">
+    <p>Upload new image (optional):</p>
+    <input type="file" name="imageUrl">
+  </div>
+  <div>
+    <label>Stock:</label>
+    <input type="number" name="stock" required value="{{product.stock}}">
+  </div>
+  <div>
+    <label>Description:</label>
+    <input type="text" name="description" value="{{product.description}}">
+  </div>
+  <div>
+    <label>Category:</label>
+    <select name="category" required>
+      {{#each categoryList}}
+        <option value="{{_id}}" {{#if isSelected}}selected{{/if}}>
+          {{name}}
+        </option>
+      {{/each}}
+    </select>
+  </div>
+  
+  <input type="submit" value="Update Product">
+</form>

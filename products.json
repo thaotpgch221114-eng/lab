@@ -1,0 +1,19 @@
+[
+  {
+   
+    "name": "iPhone 15",
+    "price": 1000,
+    "category": {
+      "$oid": "68ea03d423653baf64fe8f96"
+    }
+  },
+  {
+    
+    "name": "Galaxy S23",
+    "price": 1200,
+    "category": {
+      "$oid": "68ea03d423653baf64fe8f96"
+    }
+  }
+
+]

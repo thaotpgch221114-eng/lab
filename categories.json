@@ -1,0 +1,10 @@
+[
+  {
+    "name": "mobile",
+    "description": "điện thoại di động"
+  },
+  {
+    "name": "laptop",
+    "description": "máy tính xách tay"
+  }
+]
